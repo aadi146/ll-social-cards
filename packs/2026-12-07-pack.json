@@ -1,0 +1,126 @@
+{
+  "week": "2026-12-07",
+  "posts": [
+    {
+      "id": "p1-reason-someones-selling",
+      "insight_keys": [
+        "apartment_body_corporate_due_diligence"
+      ],
+      "pillar": "first-home",
+      "gate_score": 4,
+      "cards": [
+        {
+          "id": "2026-12-07-p1-take",
+          "type": "take",
+          "hook": "There&rsquo;s always a reason someone&rsquo;s selling. Find it before you buy.",
+          "so_what": "Buying an apartment? Read the body corporate minutes and ask what the last three special levies were for."
+        }
+      ],
+      "linkedin": "There's always a reason someone's selling. Find it before you buy.\n\nA tired landlord cashing out is a fine reason. A body corporate problem nobody mentioned is not.\n\nWith apartments, especially in sought-after inner suburbs, those problems are often well hidden. The building looks tidy, the price looks fair, and the issue only shows up in the minutes: a repair the owners keep arguing about, a special levy on the way, a dispute that's dragged on for years.\n\nSo when first-home buyers are looking at apartments, we go through the body corporate in detail before anyone makes an offer.\n\nBuying an apartment? Read the body corporate minutes and ask what the last three special levies were for.\n\nGeneral information only, not personal advice.\n\n#firsthomebuyer #apartment #melbourneproperty",
+      "instagram": "There's always a reason someone's selling. Find it before you buy.\n\nA tired landlord is a fine reason. A hidden body corporate problem is not. With apartments, the clues are usually in the minutes and the special levies, so we read them in detail before anyone makes an offer.\n\nWould you know where to look for the reason behind a sale?\n\nGeneral information only, not personal advice.\n\n#firsthomebuyer #apartment #melbourneproperty #mortgagebroker #lendingleverage"
+    },
+    {
+      "id": "p2-commercial-valuation-qa",
+      "insight_keys": [
+        "commercial_valuation_challenge_focus_key_assumption"
+      ],
+      "pillar": "business-owners",
+      "gate_score": 5,
+      "cards": [
+        {
+          "id": "2026-12-07-p2-qa",
+          "type": "qa",
+          "question": "The lender&rsquo;s valuation on my commercial property came in low. Is that the end of it?",
+          "answer": "Not always. We go back to the valuer for the reasoning behind each assumption: refurbishment allowances, lease expiry, capex. Usually one moves the number most, like treating a tenant&rsquo;s early exit option as the lease end. That&rsquo;s the one we argue."
+        }
+      ],
+      "linkedin": "One wrong assumption can knock a commercial valuation. Find it.\n\nWhen a lender questions a commercial valuation, the instinct is to argue the whole number. That rarely gets far.\n\nWhat we do instead is go back to the valuer and ask for the reasoning behind each assumption. Refurbishment allowances. Lease expiry dates. How capex is escalated. Then we put most of our effort into the one with the biggest impact.\n\nA common example: a tenant's early-termination option treated as the lease expiry. That single assumption can shift the value and how the loan services. Understand why the valuer made it, and you can argue the case properly.\n\nValuation come back low? Ask for the reasoning behind each assumption, then argue the one that matters.\n\nGeneral information only, not personal advice.\n\n#commercialproperty #businessowner #commerciallending",
+      "instagram": "One wrong assumption can knock a commercial valuation. Find it.\n\nWhen a lender questions a commercial valuation, we don't argue the whole number. We ask the valuer for the reasoning behind each assumption, like lease expiry or capex, and put our effort into the one that moves the value most.\n\nHas a valuation ever caught your business off guard?\n\nGeneral information only, not personal advice.\n\n#commercialproperty #businessowner #smallbusinessaustralia #mortgagebroker #lendingleverage"
+    },
+    {
+      "id": "p3-family-sale-note",
+      "insight_keys": [
+        "related_party_purchase_independent_valuation"
+      ],
+      "pillar": "complex-lending",
+      "gate_score": 4,
+      "cards": [
+        {
+          "id": "2026-12-07-p3-note",
+          "type": "note",
+          "text": "Buying from family? Get your own valuation, not just the bank&rsquo;s.\n\nThe bank&rsquo;s valuation tells you what it will lend against. It doesn&rsquo;t prove market value.\n\nIn a family sale at a friendly price, the authorities look at market value, not the price you agreed.\n\nAn independent valuation costs a little now and keeps the deal clean for both sides. Check the paperwork with your accountant and conveyancer.",
+          "size": 48
+        }
+      ],
+      "linkedin": "Buying from family? Get your own valuation, not just the bank's.\n\nA parent selling to a child, siblings buying each other out, a friendly price between relatives. It feels like the simple version of buying property.\n\nBut the bank's valuation only tells you what the bank is comfortable lending against. It doesn't document market value. And in a family deal, market value is what the authorities look at, not the price you agreed between yourselves.\n\nSo we recommend an independent valuation as well. It costs a little up front and keeps the transaction clean from a tax and stamp duty point of view, for both sides.\n\nBuying from family? Ask your accountant and conveyancer what paperwork keeps the sale clean.\n\nGeneral information only, not personal advice.\n\n#propertyadvice #familyproperty #homeloan",
+      "instagram": "Buying from family? Get your own valuation, not just the bank's.\n\nThe bank's valuation says what it will lend against. In a family sale at a friendly price, the authorities look at market value. An independent valuation keeps it clean for both sides. Check the details with your accountant and conveyancer.\n\nWould you have thought to get a second valuation?\n\nGeneral information only, not personal advice.\n\n#familyproperty #propertyadvice #homeloan #mortgagebroker #lendingleverage"
+    },
+    {
+      "id": "p4-building-carousel",
+      "insight_keys": [
+        "construction_loans_progress_draws",
+        "development_finance_capitalised_interest_stock_risk"
+      ],
+      "pillar": "complex-lending",
+      "gate_score": 4,
+      "cards": [
+        {
+          "id": "2026-12-07-p4-c1",
+          "type": "cover",
+          "label": "building",
+          "hook": "Building? You don&rsquo;t pay on the whole loan from day one.",
+          "sub": "And why no repayments isn&rsquo;t the same as no risk."
+        },
+        {
+          "id": "2026-12-07-p4-c2",
+          "type": "point",
+          "label": "building",
+          "n": 1,
+          "of": 4,
+          "title": "Repayments step up",
+          "body": "With a construction loan, money goes to the builder in stages. You usually pay interest only on what&rsquo;s been drawn, so repayments rise gradually as the build goes on."
+        },
+        {
+          "id": "2026-12-07-p4-c3",
+          "type": "point",
+          "label": "building",
+          "n": 2,
+          "of": 4,
+          "title": "Equity can carry the build",
+          "body": "If you already own property with equity in it, much of the build can often be funded without large out-of-pocket amounts."
+        },
+        {
+          "id": "2026-12-07-p4-c4",
+          "type": "point",
+          "label": "building",
+          "n": 3,
+          "of": 4,
+          "title": "Bigger projects, different rules",
+          "body": "Larger townhouse developments are usually funded on the project&rsquo;s numbers, not your income. Often the interest is added to the loan for 12 to 24 months instead of paid monthly."
+        },
+        {
+          "id": "2026-12-07-p4-c5",
+          "type": "point",
+          "label": "building",
+          "n": 4,
+          "of": 4,
+          "title": "The risk just moved",
+          "body": "No repayments during the build sounds good. But if the units don&rsquo;t sell on time, the debt is still due. Ask what happens to it then."
+        },
+        {
+          "id": "2026-12-07-p4-c6",
+          "type": "cta",
+          "label": "building",
+          "headline": "Building or developing?",
+          "body": "We&rsquo;ll map how the money moves at each stage, before you sign.",
+          "button": "Book a quick chat &rarr;"
+        }
+      ],
+      "linkedin": "Building? You don't pay on the whole loan from day one.\n\nWith a construction loan, the money goes to the builder in stages. You usually pay interest only on what's been drawn, so repayments rise as the build goes on. If you already own property with equity in it, much of the build can often be funded without large out-of-pocket amounts.\n\nBigger projects work differently. Larger townhouse developments are funded on the project's numbers, not your income, often with the interest added to the loan for 12 to 24 months. No monthly repayments sounds good. But the risk moved, it didn't disappear: if the units don't sell on time, the debt is still due.\n\nBefore you start, ask how repayments step up at each stage, and what happens to the debt if the sale runs late.\n\nGeneral information only, not personal advice.\n\n#construction #propertydevelopment #buildingahome",
+      "instagram": "Building? You don't pay on the whole loan from day one.\n\nConstruction loans draw down in stages, so repayments step up as the build goes on. Bigger developments often have no monthly repayments at all. Sounds great, but the risk just moves: if the units don't sell on time, the debt is still due. Swipe for how it works.\n\nWhat would you want to know before signing with a builder?\n\nGeneral information only, not personal advice.\n\n#construction #propertydevelopment #buildingahome #mortgagebroker #lendingleverage"
+    }
+  ],
+  "held_back": [],
+  "new_insights": [],
+  "note": "Built by the Friday routine on 2026-12-04. Card PNGs in cards/2026-12-07/. No RBA card: no Reserve Bank decision this week and no announcement text was provided. Plaud 20 Nov-4 Dec: only the three 24 Nov recordings, all handled last run (the named consultation was mined; the two untitled ones still have no transcript or outline in Plaud), so no new insights this week. p1 reuses apartment_body_corporate_due_diligence (used once, 2026-11-02, as one point of a carousel) to cover the first-home pillar: the only never-used first-home row (own_home_vs_rentvesting_lifestyle_call) has been held back twice. p3 and p4 are both complex lending; pillars covered: first home, business owners, complex lending. p3 and p4 insights were mined 21 Oct and are active but their status still says 'confirm wording on first use': this is their first use."
+}

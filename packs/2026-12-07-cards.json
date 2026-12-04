@@ -1,0 +1,71 @@
+[
+ {
+  "id": "2026-12-07-p1-take",
+  "type": "take",
+  "hook": "There&rsquo;s always a reason someone&rsquo;s selling. Find it before you buy.",
+  "so_what": "Buying an apartment? Read the body corporate minutes and ask what the last three special levies were for."
+ },
+ {
+  "id": "2026-12-07-p2-qa",
+  "type": "qa",
+  "question": "The lender&rsquo;s valuation on my commercial property came in low. Is that the end of it?",
+  "answer": "Not always. We go back to the valuer for the reasoning behind each assumption: refurbishment allowances, lease expiry, capex. Usually one moves the number most, like treating a tenant&rsquo;s early exit option as the lease end. That&rsquo;s the one we argue."
+ },
+ {
+  "id": "2026-12-07-p3-note",
+  "type": "note",
+  "text": "Buying from family? Get your own valuation, not just the bank&rsquo;s.\n\nThe bank&rsquo;s valuation tells you what it will lend against. It doesn&rsquo;t prove market value.\n\nIn a family sale at a friendly price, the authorities look at market value, not the price you agreed.\n\nAn independent valuation costs a little now and keeps the deal clean for both sides. Check the paperwork with your accountant and conveyancer.",
+  "size": 48
+ },
+ {
+  "id": "2026-12-07-p4-c1",
+  "type": "cover",
+  "label": "building",
+  "hook": "Building? You don&rsquo;t pay on the whole loan from day one.",
+  "sub": "And why no repayments isn&rsquo;t the same as no risk."
+ },
+ {
+  "id": "2026-12-07-p4-c2",
+  "type": "point",
+  "label": "building",
+  "n": 1,
+  "of": 4,
+  "title": "Repayments step up",
+  "body": "With a construction loan, money goes to the builder in stages. You usually pay interest only on what&rsquo;s been drawn, so repayments rise gradually as the build goes on."
+ },
+ {
+  "id": "2026-12-07-p4-c3",
+  "type": "point",
+  "label": "building",
+  "n": 2,
+  "of": 4,
+  "title": "Equity can carry the build",
+  "body": "If you already own property with equity in it, much of the build can often be funded without large out-of-pocket amounts."
+ },
+ {
+  "id": "2026-12-07-p4-c4",
+  "type": "point",
+  "label": "building",
+  "n": 3,
+  "of": 4,
+  "title": "Bigger projects, different rules",
+  "body": "Larger townhouse developments are usually funded on the project&rsquo;s numbers, not your income. Often the interest is added to the loan for 12 to 24 months instead of paid monthly."
+ },
+ {
+  "id": "2026-12-07-p4-c5",
+  "type": "point",
+  "label": "building",
+  "n": 4,
+  "of": 4,
+  "title": "The risk just moved",
+  "body": "No repayments during the build sounds good. But if the units don&rsquo;t sell on time, the debt is still due. Ask what happens to it then."
+ },
+ {
+  "id": "2026-12-07-p4-c6",
+  "type": "cta",
+  "label": "building",
+  "headline": "Building or developing?",
+  "body": "We&rsquo;ll map how the money moves at each stage, before you sign.",
+  "button": "Book a quick chat &rarr;"
+ }
+]
