@@ -1,0 +1,127 @@
+{
+ "week": "2026-12-14",
+ "posts": [
+  {
+   "id": "p1-trust-loan-agreement-qa",
+   "insight_keys": [
+    "loan_agreement_when_funding_a_trust"
+   ],
+   "pillar": "business-owners",
+   "gate_score": 4,
+   "cards": [
+    {
+     "id": "2026-12-14-p1-qa",
+     "type": "qa",
+     "question": "I&rsquo;m borrowing in my own name and putting the money into my unit trust. Anything to sort first?",
+     "answer": "Yes. Before the money moves, ask your accountant whether you need a formal loan agreement between you and the trust. Writing the loan down properly supports claiming the interest on what you borrowed. It&rsquo;s much easier to do before than after."
+    }
+   ],
+   "linkedin": "Lending money to your own trust? Write it down properly.\n\nIt's a common setup with commercial property. You borrow in your own name, then put the money into a unit trust that buys the property.\n\nOn paper it's your money going into your trust, so it can feel like a formality. But in that setup, you've lent the trust money. And documenting that loan properly is what supports claiming the interest on the split you borrowed.\n\nSo before the funds move, we ask clients to check one thing with their accountant: does this need a formal loan agreement between you and the trust?\n\nIt's a short conversation now, and a much harder one to have after settlement.\n\nGeneral information only, not personal advice.\n\n#businessowner #commercialproperty #unittrust",
+   "instagram": "Lending money to your own trust? Write it down properly.\n\nBorrowing in your own name to fund a unit trust that buys property? You've lent the trust money. Documenting that loan properly supports claiming the interest, so ask your accountant whether you need a formal loan agreement before the funds move.\n\nWould you have thought of this one before settlement?\n\nGeneral information only, not personal advice.\n\n#businessowner #commercialproperty #unittrust #mortgagebroker #lendingleverage"
+  },
+  {
+   "id": "p2-equity-quickest-deposit-take",
+   "insight_keys": [
+    "equity_release_fastest_path"
+   ],
+   "pillar": "complex-lending",
+   "gate_score": 4,
+   "cards": [
+    {
+     "id": "2026-12-14-p2-take",
+     "type": "take",
+     "hook": "The quickest deposit is often sitting in a property you already own.",
+     "so_what": "Low balance on a property you own? Ask how much equity you can release, and how fast, before a slower option."
+    }
+   ],
+   "linkedin": "The quickest deposit is often sitting in a property you already own.\n\nWhen someone wants to buy again, the conversation often starts with slower, more complicated options: new structures, extra approvals, waiting on paperwork.\n\nIf you have a low loan balance on a property you already own, releasing equity from it is often the quickest way to fund the next purchase. It can get you to the same outcome without waiting on a slower approval.\n\nAnd it doesn't have to be perfect on day one. If the structure needs tidying up, that can often happen afterwards.\n\nLow balance on a property you own? Ask how much equity you can release, and how fast, before going down a slower path.\n\nGeneral information only, not personal advice.\n\n#propertyinvestment #homeequity #melbourneproperty",
+   "instagram": "The quickest deposit is often sitting in a property you already own.\n\nIf the loan on your current place is low, releasing equity from it is often the fastest way to fund the next purchase. Same outcome, without waiting on a slower approval. The structure can often be tidied up afterwards.\n\nDo you know how much equity is sitting in your property right now?\n\nGeneral information only, not personal advice.\n\n#propertyinvestment #homeequity #melbourneproperty #mortgagebroker #lendingleverage"
+  },
+  {
+   "id": "p3-minimum-paperwork-note",
+   "insight_keys": [
+    "path_of_least_resistance_on_documents"
+   ],
+   "pillar": "business-owners",
+   "gate_score": 4,
+   "cards": [
+    {
+     "id": "2026-12-14-p3-note",
+     "type": "note",
+     "text": "We ask for the minimum paperwork first. Always.\n\nPayslips first. Tax returns if the lender needs them. Trust and company documents only when we really have to.\n\nBusy people don&rsquo;t need a forty-item checklist on day one. They need someone who knows what the lender will actually ask for.\n\nThe goal isn&rsquo;t the thickest file. It&rsquo;s the right file, quickly.",
+     "size": 48
+    }
+   ],
+   "linkedin": "We ask for the minimum paperwork first. Always.\n\nMost people expect a loan application to start with a long checklist. Every payslip, every tax return, every trust deed and company statement, all up front.\n\nWe go in phases instead. Payslips first. Tax returns if the lender needs them. Complex trust or company documents only if we really have to.\n\nFor business owners especially, that matters. Pulling together trust and company paperwork takes time you'd rather spend on the business, and often the lender never asks for it.\n\nThe goal isn't the thickest file. It's the right file, quickly.\n\nBefore you send everything you own, ask what the lender really needs.\n\nGeneral information only, not personal advice.\n\n#selfemployed #businessowner #homeloan",
+   "instagram": "We ask for the minimum paperwork first. Always.\n\nPayslips first. Tax returns if the lender needs them. Trust and company documents only when we really have to. Busy people need someone who knows what the lender will actually ask for, not a forty-item checklist on day one.\n\nHow long did your last loan application's paperwork take you?\n\nGeneral information only, not personal advice.\n\n#selfemployed #businessowner #homeloan #mortgagebroker #lendingleverage"
+  },
+  {
+   "id": "p4-before-you-refinance-carousel",
+   "insight_keys": [
+    "dont_refinance_for_small_gains",
+    "structure_over_rate",
+    "credit_market_changes_constantly"
+   ],
+   "pillar": "honest-refinancing",
+   "gate_score": 4,
+   "cards": [
+    {
+     "id": "2026-12-14-p4-c1",
+     "type": "cover",
+     "label": "refinancing",
+     "hook": "We won&rsquo;t move a loan just to move it.",
+     "sub": "Four things we weigh before we suggest a refinance."
+    },
+    {
+     "id": "2026-12-14-p4-c2",
+     "type": "point",
+     "label": "refinancing",
+     "n": 1,
+     "of": 4,
+     "title": "A good rate stays put",
+     "body": "If you already have a good rate, especially a good fixed rate, we&rsquo;d rather leave it alone. Breaking it for a small gain can cost more in fees and hassle than it saves."
+    },
+    {
+     "id": "2026-12-14-p4-c3",
+     "type": "point",
+     "label": "refinancing",
+     "n": 2,
+     "of": 4,
+     "title": "Rate alone? Call your bank",
+     "body": "If all you want is a sharper rate, you can usually just call your bank. Banks compete hard on price."
+    },
+    {
+     "id": "2026-12-14-p4-c4",
+     "type": "point",
+     "label": "refinancing",
+     "n": 3,
+     "of": 4,
+     "title": "Structure is the real win",
+     "body": "The lasting gains come from how your loans are split and secured: healthy cash flow, room to grow, and tax efficiency worked out with your accountant."
+    },
+    {
+     "id": "2026-12-14-p4-c5",
+     "type": "point",
+     "label": "refinancing",
+     "n": 4,
+     "of": 4,
+     "title": "Policy moves faster than rates",
+     "body": "Lending rules change almost daily, especially around rate moves. How a lender assesses your borrowing can shift within days. Keeping up with that is our job."
+    },
+    {
+     "id": "2026-12-14-p4-c6",
+     "type": "cta",
+     "label": "refinancing",
+     "headline": "Thinking of moving your loan?",
+     "body": "We&rsquo;ll tell you honestly whether it&rsquo;s worth it, including when it isn&rsquo;t.",
+     "button": "Book a quick chat &rarr;"
+    }
+   ],
+   "linkedin": "We won't move a loan just to move it.\n\nIf you already have a good rate, especially a good fixed rate, and we can't add something real like a cash-out you actually need, we'd rather leave it alone. Breaking a competitive fixed rate for a small gain can cost more in fees and hassle than it saves.\n\nAnd if all you want is a sharper rate, you can usually just call your bank. Banks compete hard on price.\n\nWhere we earn our keep is structure: how your loans are split and secured, so cash flow stays healthy and you have room to grow. Plus keeping up with lender policy, which changes almost daily.\n\nBefore refinancing, ask what the switch adds beyond a slightly lower rate.\n\nGeneral information only, not personal advice.\n\n#refinance #homeloan #mortgagebroker",
+   "instagram": "We won't move a loan just to move it.\n\nGot a good rate, especially a good fixed one? Breaking it for a small gain can cost more than it saves. If rate is all you want, call your bank. The lasting wins come from how your loans are split and secured.\n\nWhat would a refinance need to add for you to bother?\n\nGeneral information only, not personal advice.\n\n#refinance #homeloan #fixedrate #mortgagebroker #lendingleverage"
+  }
+ ],
+ "held_back": [],
+ "new_insights": [],
+ "note": "Built by the Friday routine on 2026-12-11. Card PNGs in cards/2026-12-14/. No RBA card: no announcement text was provided this run. Plaud 27 Nov-11 Dec: no recordings in the window (newest is 24 Nov, already handled; the two untitled 24 Nov recordings still have no transcript or outline), so no new insights. Selection took the never-used active rows, skipping own_home_vs_rentvesting_lifestyle_call (held back twice before) and subdividing_can_lift_value (drafted at 3 on 2026-11-20). p4 reuses dont_refinance_for_small_gains and structure_over_rate (last used 2026-11-09 and 2026-11-02, outside the 28-day window) to cover the refinancing pillar. p2 was rewritten once at the gate (first draft scored 3: a generic 'use your equity' line; the rewrite leads with Aadi's speed-first, tidy-the-structure-later view). Pillars: business owners (p1, p3), complex lending (p2), honest refinancing (p4)."
+}

@@ -1,0 +1,71 @@
+[
+ {
+  "id": "2026-12-14-p1-qa",
+  "type": "qa",
+  "question": "I&rsquo;m borrowing in my own name and putting the money into my unit trust. Anything to sort first?",
+  "answer": "Yes. Before the money moves, ask your accountant whether you need a formal loan agreement between you and the trust. Writing the loan down properly supports claiming the interest on what you borrowed. It&rsquo;s much easier to do before than after."
+ },
+ {
+  "id": "2026-12-14-p2-take",
+  "type": "take",
+  "hook": "The quickest deposit is often sitting in a property you already own.",
+  "so_what": "Low balance on a property you own? Ask how much equity you can release, and how fast, before a slower option."
+ },
+ {
+  "id": "2026-12-14-p3-note",
+  "type": "note",
+  "text": "We ask for the minimum paperwork first. Always.\n\nPayslips first. Tax returns if the lender needs them. Trust and company documents only when we really have to.\n\nBusy people don&rsquo;t need a forty-item checklist on day one. They need someone who knows what the lender will actually ask for.\n\nThe goal isn&rsquo;t the thickest file. It&rsquo;s the right file, quickly.",
+  "size": 48
+ },
+ {
+  "id": "2026-12-14-p4-c1",
+  "type": "cover",
+  "label": "refinancing",
+  "hook": "We won&rsquo;t move a loan just to move it.",
+  "sub": "Four things we weigh before we suggest a refinance."
+ },
+ {
+  "id": "2026-12-14-p4-c2",
+  "type": "point",
+  "label": "refinancing",
+  "n": 1,
+  "of": 4,
+  "title": "A good rate stays put",
+  "body": "If you already have a good rate, especially a good fixed rate, we&rsquo;d rather leave it alone. Breaking it for a small gain can cost more in fees and hassle than it saves."
+ },
+ {
+  "id": "2026-12-14-p4-c3",
+  "type": "point",
+  "label": "refinancing",
+  "n": 2,
+  "of": 4,
+  "title": "Rate alone? Call your bank",
+  "body": "If all you want is a sharper rate, you can usually just call your bank. Banks compete hard on price."
+ },
+ {
+  "id": "2026-12-14-p4-c4",
+  "type": "point",
+  "label": "refinancing",
+  "n": 3,
+  "of": 4,
+  "title": "Structure is the real win",
+  "body": "The lasting gains come from how your loans are split and secured: healthy cash flow, room to grow, and tax efficiency worked out with your accountant."
+ },
+ {
+  "id": "2026-12-14-p4-c5",
+  "type": "point",
+  "label": "refinancing",
+  "n": 4,
+  "of": 4,
+  "title": "Policy moves faster than rates",
+  "body": "Lending rules change almost daily, especially around rate moves. How a lender assesses your borrowing can shift within days. Keeping up with that is our job."
+ },
+ {
+  "id": "2026-12-14-p4-c6",
+  "type": "cta",
+  "label": "refinancing",
+  "headline": "Thinking of moving your loan?",
+  "body": "We&rsquo;ll tell you honestly whether it&rsquo;s worth it, including when it isn&rsquo;t.",
+  "button": "Book a quick chat &rarr;"
+ }
+]
