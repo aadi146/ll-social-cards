@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27",
+ "updated": "2026-12-11",
  "table": "LL Aadi Insights (n8n data table OyCGlRR2PYDdF3DI) — mirror",
  "count": 367,
  "rows": [
@@ -195,8 +195,8 @@
    "source": "Plaud: 10-09 Consultation: Loan Structuring for Granny Flat Construction, Cash Flow Buffer, and Borrowing Capacity Improvement (2026-10-09); Plaud: 09-18 Consultation: Unit Trust Commercial Property Financing, Guarantor Obligations, and Tax Structure (2026-09-18)",
    "status": "From Aadi's recorded calls (Plaud), 21 Oct 2026. Confirm wording on first use.",
    "active": true,
-   "used_count": 1,
-   "last_used": "2026-11-02"
+   "used_count": 2,
+   "last_used": "2026-12-14"
   },
   {
    "key": "dont_refinance_for_small_gains",
@@ -210,8 +210,8 @@
    "source": "Plaud: 08-05 Client Consultation: Investment Property Pre-Approval and Macau House vs Unit Strategy (2026-08-05); Plaud: 10-09 Consultation: Loan Structuring for Granny Flat Construction, Cash Flow Buffer, and Borrowing Capacity Improvement (2026-10-09); Plaud: 09-18 Consultation: Property Purchase & Loan Strategy (2026-09-18)",
    "status": "From Aadi's recorded calls (Plaud), 21 Oct 2026. Confirm wording on first use.",
    "active": true,
-   "used_count": 1,
-   "last_used": "2026-11-09"
+   "used_count": 2,
+   "last_used": "2026-12-14"
   },
   {
    "key": "stay_with_existing_lender_when_structure_allows",
@@ -465,8 +465,8 @@
    "source": "Plaud: 09-18 Consultation: Unit Trust Commercial Property Financing, Guarantor Obligations, and Tax Structure (2026-09-18)",
    "status": "From Aadi's recorded calls (Plaud), 21 Oct 2026. Confirm wording on first use.",
    "active": true,
-   "used_count": 0,
-   "last_used": ""
+   "used_count": 1,
+   "last_used": "2026-12-14"
   },
   {
    "key": "commercial_valuation_challenge_focus_key_assumption",
@@ -540,8 +540,8 @@
    "source": "Plaud: 08-11 Customer Consultation: Construction Finance for Renovation and Extension (2026-08-11)",
    "status": "From Aadi's recorded calls (Plaud), 21 Oct 2026. Confirm wording on first use.",
    "active": true,
-   "used_count": 0,
-   "last_used": ""
+   "used_count": 1,
+   "last_used": "2026-12-14"
   },
   {
    "key": "equity_release_fastest_path",
@@ -555,8 +555,8 @@
    "source": "Plaud: 09-21 Consultation: Property Financing and Equity Release (2026-09-21)",
    "status": "From Aadi's recorded calls (Plaud), 21 Oct 2026. Confirm wording on first use.",
    "active": true,
-   "used_count": 0,
-   "last_used": ""
+   "used_count": 1,
+   "last_used": "2026-12-14"
   },
   {
    "key": "credit_market_changes_constantly",
@@ -570,8 +570,8 @@
    "source": "Plaud: 10-09 Call with Quan: First-Time Homebuyer Loan Strategy (2026-10-09)",
    "status": "From Aadi's recorded calls (Plaud), 21 Oct 2026. Confirm wording on first use.",
    "active": true,
-   "used_count": 0,
-   "last_used": ""
+   "used_count": 1,
+   "last_used": "2026-12-14"
   },
   {
    "key": "pay_down_to_80_lvr_to_unlock_better_rate",
