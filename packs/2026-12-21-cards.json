@@ -1,0 +1,61 @@
+[
+ {
+  "id": "2026-12-21-p1-myth",
+  "type": "myth",
+  "myth": "Put every dollar you&rsquo;ve saved into the deposit.",
+  "reality": "With a 5% scheme, we often keep some savings back.",
+  "because": "You borrow a bit more, so your borrowing capacity has to stretch. But the savings you hold back can sit in an offset as your buffer."
+ },
+ {
+  "id": "2026-12-21-p2-take",
+  "type": "take",
+  "hook": "Equity sitting ready costs nothing until you use it.",
+  "so_what": "Planning to invest later? Ask about an interest-only split parked in your offset, ready before you need it."
+ },
+ {
+  "id": "2026-12-21-p3-note",
+  "type": "note",
+  "size": 48,
+  "text": "The cheapest money for a business is usually secured by a house.\n\nAn overdraft or unsecured business line costs far more than credit secured against residential property.\n\nBut some owners want the family home kept right out of the business. We respect that, and look at business-only options.\n\nCheapest isn&rsquo;t the only test. What you&rsquo;re willing to put on the line matters just as much."
+ },
+ {
+  "id": "2026-12-21-p4-n1",
+  "type": "note",
+  "n": 1,
+  "of": 5,
+  "size": 50,
+  "text": "Pay down your home loan first, not the investment loan.\n\nIf you hold both, plus some savings, it&rsquo;s tempting to treat every spare dollar the same.\n\nWe don&rsquo;t. Where each dollar sits decides how hard it works. Three rules we use."
+ },
+ {
+  "id": "2026-12-21-p4-n2",
+  "type": "note",
+  "n": 2,
+  "of": 5,
+  "size": 50,
+  "text": "First, cash in a savings account.\n\nYou pay tax on the interest it earns. Parked in an offset, it saves you interest on the loan instead, and that saving isn&rsquo;t taxed.\n\nSame money. Still there when you need it."
+ },
+ {
+  "id": "2026-12-21-p4-n3",
+  "type": "note",
+  "n": 3,
+  "of": 5,
+  "size": 50,
+  "text": "Second, extra repayments go on the home loan.\n\nWe usually keep the investment loan on interest-only.\n\nHome loan interest usually isn&rsquo;t deductible. Investment loan interest often is. Check the tax side with your accountant."
+ },
+ {
+  "id": "2026-12-21-p4-n4",
+  "type": "note",
+  "n": 4,
+  "of": 5,
+  "size": 50,
+  "text": "Third, redraw isn&rsquo;t savings.\n\nMoney in redraw has already paid down your home loan. Pull it out to invest and you muddy what that loan was for.\n\nA separate split for the investment keeps the two cleanly apart."
+ },
+ {
+  "id": "2026-12-21-p4-n5",
+  "type": "note",
+  "n": 5,
+  "of": 5,
+  "size": 50,
+  "text": "None of this is about the rate.\n\nIt&rsquo;s about which debt you shrink, which you keep, and keeping them in separate lanes.\n\nOne exception: if you plan to move into the investment one day, the answer changes."
+ }
+]

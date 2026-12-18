@@ -1,0 +1,117 @@
+{
+ "week": "2026-12-21",
+ "posts": [
+  {
+   "id": "p1-five-percent-keep-savings-myth",
+   "insight_keys": [
+    "five_percent_deposit_keep_savings_buffer"
+   ],
+   "pillar": "first-home",
+   "gate_score": 4,
+   "cards": [
+    {
+     "id": "2026-12-21-p1-myth",
+     "type": "myth",
+     "myth": "Put every dollar you&rsquo;ve saved into the deposit.",
+     "reality": "With a 5% scheme, we often keep some savings back.",
+     "because": "You borrow a bit more, so your borrowing capacity has to stretch. But the savings you hold back can sit in an offset as your buffer."
+    }
+   ],
+   "linkedin": "Qualify for a 5% deposit scheme? Use it and keep your savings.\n\nThe instinct with a first home is to tip in every dollar you've saved. Bigger deposit, smaller loan, job done.\n\nIf you qualify for a low-deposit scheme, we often prefer using it and holding part of your savings back.\n\nThere's a trade-off. A smaller deposit means a bigger loan, so your borrowing capacity has to stretch to cover it. But the savings you keep can sit in an offset, still cutting the interest you pay, and still there if something goes wrong in the first few months.\n\nBefore you empty the account, ask whether a smaller deposit and a bigger buffer leaves you better off.\n\nGeneral information only, not personal advice.\n\n#firsthomebuyer #homeloan #melbourneproperty",
+   "instagram": "Qualify for a 5% deposit scheme? Use it and keep your savings.\n\nTipping every dollar into the deposit feels responsible. But if you qualify for a low-deposit scheme, we often prefer holding some savings back. You borrow a little more, so your capacity has to stretch, but that money can sit in an offset as your buffer.\n\nWould you rather have a bigger deposit or a bigger buffer?\n\nGeneral information only, not personal advice.\n\n#firsthomebuyer #firsthome #homeloan #mortgagebroker #lendingleverage"
+  },
+  {
+   "id": "p2-equity-ready-take",
+   "insight_keys": [
+    "undrawn_facility_in_offset_costs_nothing"
+   ],
+   "pillar": "complex-lending",
+   "gate_score": 4,
+   "cards": [
+    {
+     "id": "2026-12-21-p2-take",
+     "type": "take",
+     "hook": "Equity sitting ready costs nothing until you use it.",
+     "so_what": "Planning to invest later? Ask about an interest-only split parked in your offset, ready before you need it."
+    }
+   ],
+   "linkedin": "Equity sitting ready costs nothing until you use it.\n\nWhen people plan an investment purchase in the next year or two, they often wait until they've found the property to sort out the equity. Then it's a scramble against a settlement date.\n\nWe often set it up earlier. Release the equity as an interest-only split and park the funds in an offset. Until you actually use the money, the offset cancels the interest, so your effective repayment is zero.\n\nWhen you do buy, the funds are ready and repayments start from there. How that interest is treated for tax is a question for your accountant.\n\nPlanning to invest later? Ask whether a split parked in an offset beats scrambling at the last minute.\n\nGeneral information only, not personal advice.\n\n#propertyinvestment #homeequity #offsetaccount",
+   "instagram": "Equity sitting ready costs nothing until you use it.\n\nPlanning an investment in the next year or two? We often release the equity early as an interest-only split and park the funds in an offset. Until you use the money, your effective repayment is zero. When you find the property, it's ready. The tax side: with your accountant.\n\nWould having the funds ready change how you shop for the next property?\n\nGeneral information only, not personal advice.\n\n#propertyinvestment #homeequity #offsetaccount #mortgagebroker #lendingleverage"
+  },
+  {
+   "id": "p3-business-money-house-note",
+   "insight_keys": [
+    "mortgage_backed_credit_cheapest_for_business"
+   ],
+   "pillar": "business-owners",
+   "gate_score": 4,
+   "cards": [
+    {
+     "id": "2026-12-21-p3-note",
+     "type": "note",
+     "size": 48,
+     "text": "The cheapest money for a business is usually secured by a house.\n\nAn overdraft or unsecured business line costs far more than credit secured against residential property.\n\nBut some owners want the family home kept right out of the business. We respect that, and look at business-only options.\n\nCheapest isn&rsquo;t the only test. What you&rsquo;re willing to put on the line matters just as much."
+    }
+   ],
+   "linkedin": "The cheapest money for a business is usually secured by a house.\n\nWhen a growing business needs cash, most owners go straight to the overdraft or an unsecured business line of credit. Credit secured against residential property is usually priced well below both, and it can be lent on to the business through a proper loan agreement.\n\nBut cheapest isn't the only test. Some owners want the family home kept right out of the business, and that's a fair call. When that's the brief, we respect it and look at business-only options instead.\n\nSo before you extend the overdraft, ask two questions: what would a property-secured facility cost, and do you want your home involved at all?\n\nGeneral information only, not personal advice.\n\n#businessowner #smallbusiness #cashflow",
+   "instagram": "The cheapest money for a business is usually secured by a house.\n\nCredit secured against residential property is usually priced well below an overdraft or unsecured business line. But some owners want the family home kept out of the business entirely. Fair call. Then we look at business-only options.\n\nWould you put your home behind your business?\n\nGeneral information only, not personal advice.\n\n#businessowner #smallbusiness #cashflow #mortgagebroker #lendingleverage"
+  },
+  {
+   "id": "p4-where-spare-cash-goes-thread",
+   "insight_keys": [
+    "investment_debt_interest_only_pay_down_home",
+    "idle_cash_belongs_in_an_offset",
+    "redraw_is_not_savings_debt_recycling"
+   ],
+   "pillar": "complex-lending",
+   "gate_score": 4,
+   "cards": [
+    {
+     "id": "2026-12-21-p4-n1",
+     "type": "note",
+     "n": 1,
+     "of": 5,
+     "size": 50,
+     "text": "Pay down your home loan first, not the investment loan.\n\nIf you hold both, plus some savings, it&rsquo;s tempting to treat every spare dollar the same.\n\nWe don&rsquo;t. Where each dollar sits decides how hard it works. Three rules we use."
+    },
+    {
+     "id": "2026-12-21-p4-n2",
+     "type": "note",
+     "n": 2,
+     "of": 5,
+     "size": 50,
+     "text": "First, cash in a savings account.\n\nYou pay tax on the interest it earns. Parked in an offset, it saves you interest on the loan instead, and that saving isn&rsquo;t taxed.\n\nSame money. Still there when you need it."
+    },
+    {
+     "id": "2026-12-21-p4-n3",
+     "type": "note",
+     "n": 3,
+     "of": 5,
+     "size": 50,
+     "text": "Second, extra repayments go on the home loan.\n\nWe usually keep the investment loan on interest-only.\n\nHome loan interest usually isn&rsquo;t deductible. Investment loan interest often is. Check the tax side with your accountant."
+    },
+    {
+     "id": "2026-12-21-p4-n4",
+     "type": "note",
+     "n": 4,
+     "of": 5,
+     "size": 50,
+     "text": "Third, redraw isn&rsquo;t savings.\n\nMoney in redraw has already paid down your home loan. Pull it out to invest and you muddy what that loan was for.\n\nA separate split for the investment keeps the two cleanly apart."
+    },
+    {
+     "id": "2026-12-21-p4-n5",
+     "type": "note",
+     "n": 5,
+     "of": 5,
+     "size": 50,
+     "text": "None of this is about the rate.\n\nIt&rsquo;s about which debt you shrink, which you keep, and keeping them in separate lanes.\n\nOne exception: if you plan to move into the investment one day, the answer changes."
+    }
+   ],
+   "linkedin": "Pay down your home loan first, not the investment loan.\n\nIf you hold a home loan, an investment loan and some savings, it's tempting to treat every spare dollar the same. We don't.\n\nSavings sitting in a savings account earn interest you pay tax on. In an offset, they save you interest on the loan instead.\n\nExtra repayments go on the home loan, with the investment loan on interest-only. Home loan interest usually isn't deductible; investment loan interest often is.\n\nAnd money in redraw isn't savings. Pull it out to invest and you muddy the loan's purpose. A separate split keeps things clean.\n\nThe exception: if you plan to move into the investment later, the answer changes. Check the tax side with your accountant.\n\nGeneral information only, not personal advice.\n\n#propertyinvestment #offsetaccount #homeloan",
+   "instagram": "Pay down your home loan first, not the investment loan.\n\nGot a home loan, an investment loan and some savings? Savings go in the offset. Extra repayments go on the home loan. Redraw stays out of your investing. Swipe for why, and the one exception. The tax side: with your accountant.\n\nWhich of the three are you already doing?\n\nGeneral information only, not personal advice.\n\n#propertyinvestment #offsetaccount #homeloan #mortgagebroker #lendingleverage"
+  }
+ ],
+ "held_back": [],
+ "new_insights": [],
+ "note": "Built by the Friday routine on 2026-12-18. Card PNGs in cards/2026-12-21/. No RBA card: no announcement text was provided this run. Plaud 4-18 Dec: no recordings in the window (newest is 24 Nov, already handled), so no new insights. Selection took the active rows with the oldest last_used (2026-11-02 and 2026-11-09), skipping own_home_vs_rentvesting_lifestyle_call and subdividing_can_lift_value (both previously scored 3 at the gate) and anything used on or after 2026-11-23. Each reused key gets a new format or angle versus its first use: five_percent (carousel point -> myth), undrawn facility (carousel point -> take), business money (myth -> note leading with the keep-the-home-out choice), pay-down-home (myth -> five-slide note thread combined with offset and redraw). Pillars: first home (p1), complex lending (p2, p4), business owners (p3)."
+}
