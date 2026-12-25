@@ -1,0 +1,60 @@
+[
+ {
+  "id": "2026-12-28-p1-qa",
+  "type": "qa",
+  "question": "Every bank quoted near-identical fees on our working-capital facility. What actually moves the price?",
+  "answer": "Security. On bigger trade and working-capital facilities, fees across the major banks look much the same. What shifts the rate is what backs the limit. It doesn&rsquo;t have to be everything: cover of around 30 to 40 percent, from property or a term deposit, gives a bank a lot of comfort."
+ },
+ {
+  "id": "2026-12-28-p2-question",
+  "type": "question",
+  "question": "Is your buffer built for the first two years, not the whole thirty?",
+  "body": "Incomes tend to rise and the debt shrinks in real terms. The start is usually the hardest stretch."
+ },
+ {
+  "id": "2026-12-28-p3-note",
+  "type": "note",
+  "size": 50,
+  "text": "Bridging finance is usually the expensive way to solve a timing problem.\n\nWhile it runs, you carry the old loan and the new one. That can cost thousands.\n\nWhen settlements are only days apart, we&rsquo;d rather move the dates to line up, or use an offset or line of credit against the equity you already have.\n\nA bridge is for a gap of months, not days."
+ },
+ {
+  "id": "2026-12-28-p4-n1",
+  "type": "note",
+  "n": 1,
+  "of": 5,
+  "size": 50,
+  "text": "Buying your first home? The loan is the easy bit.\n\nWith the right preparation, finance is usually the part that goes fastest.\n\nThe hard part is choosing the place, pricing it and getting the contract right. Here&rsquo;s how we split the work."
+ },
+ {
+  "id": "2026-12-28-p4-n2",
+  "type": "note",
+  "n": 2,
+  "of": 5,
+  "size": 50,
+  "text": "Start with a budget, not a listing.\n\nRoughly five times your income is where borrowing power starts, before HECS, car loans and cards come off.\n\nIt&rsquo;s not a quote. It stops wasted weekends. Then we run the real number through several lenders."
+ },
+ {
+  "id": "2026-12-28-p4-n3",
+  "type": "note",
+  "n": 3,
+  "of": 5,
+  "size": 50,
+  "text": "You do the inspecting.\n\nIn a home you&rsquo;ll live in, how a place feels when you walk in matters most. Nobody can do that part for you.\n\nIt&rsquo;s also why, for a first home, we rarely think a buyer&rsquo;s agent is worth one to two percent of the price."
+ },
+ {
+  "id": "2026-12-28-p4-n4",
+  "type": "note",
+  "n": 4,
+  "of": 5,
+  "size": 50,
+  "text": "We do the data and the negotiating.\n\nIs it good value against what&rsquo;s sold nearby? What should you offer, and when should you walk away?\n\nThen we check the contract terms and stay on it through to settlement and the keys."
+ },
+ {
+  "id": "2026-12-28-p4-n5",
+  "type": "note",
+  "n": 5,
+  "of": 5,
+  "size": 50,
+  "text": "So don&rsquo;t just ask a broker what rate they can get.\n\nAsk what they do between pre-approval and the keys.\n\nThat&rsquo;s where most first-home buyers need the help."
+ }
+]

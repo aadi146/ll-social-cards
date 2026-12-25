@@ -1,0 +1,116 @@
+{
+ "week": "2026-12-28",
+ "posts": [
+  {
+   "id": "p1-business-security-qa",
+   "insight_keys": [
+    "security_biggest_lever_trade_finance"
+   ],
+   "pillar": "business-owners",
+   "gate_score": 4,
+   "cards": [
+    {
+     "id": "2026-12-28-p1-qa",
+     "type": "qa",
+     "question": "Every bank quoted near-identical fees on our working-capital facility. What actually moves the price?",
+     "answer": "Security. On bigger trade and working-capital facilities, fees across the major banks look much the same. What shifts the rate is what backs the limit. It doesn&rsquo;t have to be everything: cover of around 30 to 40 percent, from property or a term deposit, gives a bank a lot of comfort."
+    }
+   ],
+   "linkedin": "Want a better rate on business funding? Offer security.\n\nA question we hear from business owners comparing trade or working-capital facilities: every bank quoted near-identical fees, so where's the room to move?\n\nOn a facility of any real size, it's rarely in the fees. It's in the security.\n\nA bank will want some cover for a meaningful limit anyway. It doesn't have to be all of it. Partial security, often around 30 to 40 percent of the limit, from property or cash such as a term deposit, gives a lender a lot of comfort, and comfort is what moves the price.\n\nBefore you accept the first quote, ask how much partial security would change it.\n\nGeneral information only, not personal advice.\n\n#businessowner #workingcapital #smallbusiness",
+   "instagram": "Want a better rate on business funding? Offer security.\n\nComparing working-capital facilities and every bank's fees look the same? That's normal. On bigger limits, the room to move is in the security. Partial cover, often around 30 to 40 percent of the limit from property or a term deposit, gives a bank a lot of comfort.\n\nWhat would you be willing to put behind your business facility?\n\nGeneral information only, not personal advice.\n\n#businessowner #workingcapital #smallbusiness #mortgagebroker #lendingleverage"
+  },
+  {
+   "id": "p2-first-two-years-question",
+   "insight_keys": [
+    "debt_gets_easier_over_time"
+   ],
+   "pillar": "money-habits",
+   "gate_score": 4,
+   "cards": [
+    {
+     "id": "2026-12-28-p2-question",
+     "type": "question",
+     "question": "Is your buffer built for the first two years, not the whole thirty?",
+     "body": "Incomes tend to rise and the debt shrinks in real terms. The start is usually the hardest stretch."
+    }
+   ],
+   "linkedin": "Your mortgage feels biggest on day one. It gets easier.\n\nThat's not a pep talk. Two things work in your favour over time. Incomes, especially early in a career, tend to rise. And inflation slowly shrinks the real size of the debt.\n\nSo the first couple of years are usually the hardest stretch. That's where we'd point your buffer: enough set aside to carry the early repayments through a rate rise, a big bill or a quiet month at work.\n\nIf you're about to buy, plan your buffer for the first two years, not the whole thirty.\n\nGeneral information only, not personal advice.\n\n#firsthomebuyer #homeloan #moneyhabits",
+   "instagram": "Your mortgage feels biggest on day one. It gets easier.\n\nIncomes tend to rise, and inflation slowly shrinks the real size of the debt. So the first couple of years are usually the hardest. That's the stretch to build your buffer for, not the whole thirty.\n\nHow many months of repayments could you cover if work went quiet?\n\nGeneral information only, not personal advice.\n\n#firsthomebuyer #homeloan #moneyhabits #mortgagebroker #lendingleverage"
+  },
+  {
+   "id": "p3-bridging-days-not-months-note",
+   "insight_keys": [
+    "avoid_bridging_finance_where_possible"
+   ],
+   "pillar": "complex-lending",
+   "gate_score": 4,
+   "cards": [
+    {
+     "id": "2026-12-28-p3-note",
+     "type": "note",
+     "size": 50,
+     "text": "Bridging finance is usually the expensive way to solve a timing problem.\n\nWhile it runs, you carry the old loan and the new one. That can cost thousands.\n\nWhen settlements are only days apart, we&rsquo;d rather move the dates to line up, or use an offset or line of credit against the equity you already have.\n\nA bridge is for a gap of months, not days."
+    }
+   ],
+   "linkedin": "Bridging finance is usually the expensive way to solve a timing problem.\n\nWhen you're upgrading, the new place and the sale of the old one rarely settle on the same day. A bridging loan is the obvious fix, and while it runs you're carrying both loans. That can cost thousands.\n\nIf the gap is only a few days, we'd rather ask for the settlement dates to be moved so they line up. Where that won't work, an offset or a line of credit against the equity you already have can often cover it.\n\nA bridge earns its cost when the gap is months, not days. Before you sign up for one, ask how many days you're actually bridging.\n\nGeneral information only, not personal advice.\n\n#upgrading #homeloan #melbourneproperty",
+   "instagram": "Bridging finance is usually the expensive way to solve a timing problem.\n\nUpgrading, and the two settlements are a few days apart? A bridge means carrying both loans, and that can cost thousands. We'd rather move the dates to line up, or use an offset or line of credit against the equity you already have.\n\nHow many days apart are your two settlements, really?\n\nGeneral information only, not personal advice.\n\n#upgrading #homeloan #bridgingfinance #mortgagebroker #lendingleverage"
+  },
+  {
+   "id": "p4-first-home-who-does-what-thread",
+   "insight_keys": [
+    "first_home_whole_journey_not_just_loan",
+    "borrowing_capacity_five_times_income",
+    "buyers_agent_not_worth_it_first_home"
+   ],
+   "pillar": "first-home",
+   "gate_score": 4,
+   "cards": [
+    {
+     "id": "2026-12-28-p4-n1",
+     "type": "note",
+     "n": 1,
+     "of": 5,
+     "size": 50,
+     "text": "Buying your first home? The loan is the easy bit.\n\nWith the right preparation, finance is usually the part that goes fastest.\n\nThe hard part is choosing the place, pricing it and getting the contract right. Here&rsquo;s how we split the work."
+    },
+    {
+     "id": "2026-12-28-p4-n2",
+     "type": "note",
+     "n": 2,
+     "of": 5,
+     "size": 50,
+     "text": "Start with a budget, not a listing.\n\nRoughly five times your income is where borrowing power starts, before HECS, car loans and cards come off.\n\nIt&rsquo;s not a quote. It stops wasted weekends. Then we run the real number through several lenders."
+    },
+    {
+     "id": "2026-12-28-p4-n3",
+     "type": "note",
+     "n": 3,
+     "of": 5,
+     "size": 50,
+     "text": "You do the inspecting.\n\nIn a home you&rsquo;ll live in, how a place feels when you walk in matters most. Nobody can do that part for you.\n\nIt&rsquo;s also why, for a first home, we rarely think a buyer&rsquo;s agent is worth one to two percent of the price."
+    },
+    {
+     "id": "2026-12-28-p4-n4",
+     "type": "note",
+     "n": 4,
+     "of": 5,
+     "size": 50,
+     "text": "We do the data and the negotiating.\n\nIs it good value against what&rsquo;s sold nearby? What should you offer, and when should you walk away?\n\nThen we check the contract terms and stay on it through to settlement and the keys."
+    },
+    {
+     "id": "2026-12-28-p4-n5",
+     "type": "note",
+     "n": 5,
+     "of": 5,
+     "size": 50,
+     "text": "So don&rsquo;t just ask a broker what rate they can get.\n\nAsk what they do between pre-approval and the keys.\n\nThat&rsquo;s where most first-home buyers need the help."
+    }
+   ],
+   "linkedin": "Buying your first home? The loan is the easy bit.\n\nWith the right preparation, finance is usually the part that goes fastest. The hard part is everything around it, so here's how we split the work.\n\nStart with a budget. Roughly five times your income is where borrowing power starts, before HECS and other debts come off. Then we run the real number through several lenders.\n\nYou do the inspecting, because how a place feels matters most. That's also why, for a first home, we rarely think a buyer's agent is worth one to two percent of the price.\n\nWe do the data, the offer and the negotiation, then the contract through to the keys.\n\nAsk your broker what they do between pre-approval and keys, not just what rate they get.\n\nGeneral information only, not personal advice.\n\n#firsthomebuyer #firsthome #melbourneproperty",
+   "instagram": "Buying your first home? The loan is the easy bit.\n\nSwipe for how we split the work: a rough budget first, you do the inspecting, and we do the data, the negotiation and the contract, all the way to the keys.\n\nWhat's the part of buying you feel least ready for?\n\nGeneral information only, not personal advice.\n\n#firsthomebuyer #firsthome #melbourneproperty #mortgagebroker #lendingleverage"
+  }
+ ],
+ "held_back": [],
+ "new_insights": [],
+ "note": "Built by the Friday routine on 2026-12-25. Card PNGs in cards/2026-12-28/. No RBA card: no decision this week and no announcement text was provided. Plaud 11-25 Dec: no recordings in the window (newest is 24 Nov, already handled), so no new insights. Selection took the active rows with the oldest last_used (2026-11-02, 2026-11-09, 2026-11-16), skipping own_home_vs_rentvesting_lifestyle_call and subdividing_can_lift_value (both previously scored 3 at the gate), fund_investment_from_equity_no_cross_collateral (too close to last week's separate-split thread) and anything used on or after 2026-11-30. Each reused key gets a new format: security (take -> qa), debt_gets_easier (carousel point -> question; first draft scored 3, rewritten around 'first two years, not the whole thirty' and rescored 4), bridging (myth -> note), first home trio (carousel/stat/take -> five-slide note thread). Pillars: business owners (p1), money habits (p2), complex lending (p3), first home (p4)."
+}
