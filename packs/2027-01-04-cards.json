@@ -1,0 +1,61 @@
+[
+ {
+  "id": "2027-01-04-p1-myth",
+  "type": "myth",
+  "myth": "Keep your savings and keep paying the car off.",
+  "reality": "Got savings and a car loan? Clear the car first.",
+  "because": "Car repayments cut what a lender will let you borrow, and the interest you&rsquo;d keep paying usually outweighs any break fee."
+ },
+ {
+  "id": "2027-01-04-p2-qa",
+  "type": "qa",
+  "question": "I&rsquo;m changing jobs before we buy. Does it matter if I take a contract role?",
+  "answer": "If a purchase is close, yes. Lenders treat contract income much like self-employed income, so it needs a track record before it counts. That can push your purchase back by a year. A permanent salary can count almost straight away. Ask how a move would be treated before you accept it."
+ },
+ {
+  "id": "2027-01-04-p3-note",
+  "type": "note",
+  "size": 44,
+  "text": "Building with a mate? Don&rsquo;t do it in your own names.\n\nTwo friends, a block of land, a couple of townhouses. The plan gets all the attention. Whose name it goes in often gets skipped.\n\nA trust or company, set up with your accountant, limits how far a problem with the project can reach into your personal finances.\n\nAnd two strong borrowers in one structure can support a bigger project than either could alone."
+ },
+ {
+  "id": "2027-01-04-p4-n1",
+  "type": "note",
+  "n": 1,
+  "of": 5,
+  "size": 50,
+  "text": "Keep your home and your investment in separate lanes.\n\nBuying an investment with the equity in your home is one of the most common things we help with.\n\nHow it&rsquo;s wired up matters for years."
+ },
+ {
+  "id": "2027-01-04-p4-n2",
+  "type": "note",
+  "n": 2,
+  "of": 5,
+  "size": 50,
+  "text": "The easy way is to tie both properties together as security for each other. That&rsquo;s called cross-collateralising.\n\nIt works on day one.\n\nIt&rsquo;s later, when you want to sell, refinance or buy again, that it gets in the way."
+ },
+ {
+  "id": "2027-01-04-p4-n3",
+  "type": "note",
+  "n": 3,
+  "of": 5,
+  "size": 50,
+  "text": "What we&rsquo;d rather do: a separate cash-out split against your home for the deposit and costs.\n\nThe investment loan then stands on its own, secured by the investment."
+ },
+ {
+  "id": "2027-01-04-p4-n4",
+  "type": "note",
+  "n": 4,
+  "of": 5,
+  "size": 50,
+  "text": "Two things you get from that.\n\nFlexibility: each property can be changed without dragging the other along.\n\nA clean split used only for the investment. How that interest is treated is one for your accountant."
+ },
+ {
+  "id": "2027-01-04-p4-n5",
+  "type": "note",
+  "n": 5,
+  "of": 5,
+  "size": 50,
+  "text": "So when you buy with equity, don&rsquo;t just ask how much you can borrow.\n\nAsk how the two properties will be tied together.\n\nIdeally, they won&rsquo;t be."
+ }
+]

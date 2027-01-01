@@ -1,0 +1,120 @@
+{
+ "week": "2027-01-04",
+ "posts": [
+  {
+   "id": "p1-clear-the-car-myth",
+   "insight_keys": [
+    "pay_off_car_loan_before_mortgage"
+   ],
+   "pillar": "money-habits",
+   "gate_score": 4,
+   "cards": [
+    {
+     "id": "2027-01-04-p1-myth",
+     "type": "myth",
+     "myth": "Keep your savings and keep paying the car off.",
+     "reality": "Got savings and a car loan? Clear the car first.",
+     "because": "Car repayments cut what a lender will let you borrow, and the interest you&rsquo;d keep paying usually outweighs any break fee."
+    }
+   ],
+   "linkedin": "Got savings and a car loan? Clear the car first.\n\nWe see it often with first-home buyers: a healthy savings balance sitting next to a car loan, and a plan to keep paying the car off as normal.\n\nBefore you apply for a home loan, paying the car out is often a no-brainer, even if there's a payout or break fee. Two reasons. Those car repayments come straight off what a lender will let you borrow. And the interest you'd keep paying usually outweighs the break cost.\n\nClear it, and the only debt left to think about is the mortgage.\n\nAsk what paying out the car loan, break fee included, does to your borrowing power.\n\nGeneral information only, not personal advice.\n\n#firsthomebuyer #homeloan #moneyhabits",
+   "instagram": "Got savings and a car loan? Clear the car first.\n\nBefore you apply for a home loan, paying the car out is often worth it, even with a break fee. Those repayments cut what you can borrow, and the interest you'd keep paying usually outweighs the break cost.\n\nWhat would your borrowing power look like without the car loan?\n\nGeneral information only, not personal advice.\n\n#firsthomebuyer #homeloan #moneyhabits #mortgagebroker #lendingleverage"
+  },
+  {
+   "id": "p2-permanent-role-qa",
+   "insight_keys": [
+    "permanent_payg_beats_contracting_for_timing"
+   ],
+   "pillar": "first-home",
+   "gate_score": 4,
+   "cards": [
+    {
+     "id": "2027-01-04-p2-qa",
+     "type": "qa",
+     "question": "I&rsquo;m changing jobs before we buy. Does it matter if I take a contract role?",
+     "answer": "If a purchase is close, yes. Lenders treat contract income much like self-employed income, so it needs a track record before it counts. That can push your purchase back by a year. A permanent salary can count almost straight away. Ask how a move would be treated before you accept it."
+    }
+   ],
+   "linkedin": "Changing jobs before you buy? Take the permanent role.\n\nA question we get from people planning to buy this year: I'm changing jobs anyway, and the contract role might pay more. Does it matter which one I take?\n\nIf a purchase is close, it does. Lenders treat contract income much like self-employed income. It needs a track record, and usually tax returns, before it counts. That can push your purchase back by a year.\n\nA permanent salary can be used almost straight away.\n\nSo if you're weighing two offers and a purchase is on the horizon, ask how each would be treated before you accept.\n\nGeneral information only, not personal advice.\n\n#firsthomebuyer #homeloan #contracting",
+   "instagram": "Changing jobs before you buy? Take the permanent role.\n\nLenders treat contract income much like self-employed income, so it needs a track record before it counts. That can push a purchase back by a year. A permanent salary can count almost straight away.\n\nWeighing up a job offer this year? Do you know how a lender would see it?\n\nGeneral information only, not personal advice.\n\n#firsthomebuyer #homeloan #contracting #mortgagebroker #lendingleverage"
+  },
+  {
+   "id": "p3-building-with-a-mate-note",
+   "insight_keys": [
+    "joint_ventures_in_trust_or_company"
+   ],
+   "pillar": "business-owners",
+   "gate_score": 4,
+   "cards": [
+    {
+     "id": "2027-01-04-p3-note",
+     "type": "note",
+     "size": 44,
+     "text": "Building with a mate? Don&rsquo;t do it in your own names.\n\nTwo friends, a block of land, a couple of townhouses. The plan gets all the attention. Whose name it goes in often gets skipped.\n\nA trust or company, set up with your accountant, limits how far a problem with the project can reach into your personal finances.\n\nAnd two strong borrowers in one structure can support a bigger project than either could alone."
+    }
+   ],
+   "linkedin": "Building with a mate? Don't do it in your own names.\n\nTwo friends, a block of land, a plan for a couple of townhouses. The plan gets the attention. Whose name it all goes in often gets skipped.\n\nWe'd recommend a trust or company, set up with your accountant, rather than your individual names.\n\nIt limits how far a problem with the project can reach into your personal finances. And two strong borrowers pooled in one structure can support a bigger project with mainstream lenders than either could alone.\n\nBefore you sign anything together, sit down with your accountant and agree the structure.\n\nGeneral information only, not personal advice.\n\n#propertydevelopment #jointventure #businessowner",
+   "instagram": "Building with a mate? Don't do it in your own names.\n\nA trust or company, set up with your accountant, limits how far a problem with the project can reach into your personal finances. And two strong borrowers in one structure can support a bigger project with mainstream lenders.\n\nHave you and your project partner agreed whose name it goes in?\n\nGeneral information only, not personal advice.\n\n#propertydevelopment #jointventure #townhouses #mortgagebroker #lendingleverage"
+  },
+  {
+   "id": "p4-separate-lanes-thread",
+   "insight_keys": [
+    "fund_investment_from_equity_no_cross_collateral"
+   ],
+   "pillar": "complex-lending",
+   "gate_score": 4,
+   "cards": [
+    {
+     "id": "2027-01-04-p4-n1",
+     "type": "note",
+     "n": 1,
+     "of": 5,
+     "size": 50,
+     "text": "Keep your home and your investment in separate lanes.\n\nBuying an investment with the equity in your home is one of the most common things we help with.\n\nHow it&rsquo;s wired up matters for years."
+    },
+    {
+     "id": "2027-01-04-p4-n2",
+     "type": "note",
+     "n": 2,
+     "of": 5,
+     "size": 50,
+     "text": "The easy way is to tie both properties together as security for each other. That&rsquo;s called cross-collateralising.\n\nIt works on day one.\n\nIt&rsquo;s later, when you want to sell, refinance or buy again, that it gets in the way."
+    },
+    {
+     "id": "2027-01-04-p4-n3",
+     "type": "note",
+     "n": 3,
+     "of": 5,
+     "size": 50,
+     "text": "What we&rsquo;d rather do: a separate cash-out split against your home for the deposit and costs.\n\nThe investment loan then stands on its own, secured by the investment."
+    },
+    {
+     "id": "2027-01-04-p4-n4",
+     "type": "note",
+     "n": 4,
+     "of": 5,
+     "size": 50,
+     "text": "Two things you get from that.\n\nFlexibility: each property can be changed without dragging the other along.\n\nA clean split used only for the investment. How that interest is treated is one for your accountant."
+    },
+    {
+     "id": "2027-01-04-p4-n5",
+     "type": "note",
+     "n": 5,
+     "of": 5,
+     "size": 50,
+     "text": "So when you buy with equity, don&rsquo;t just ask how much you can borrow.\n\nAsk how the two properties will be tied together.\n\nIdeally, they won&rsquo;t be."
+    }
+   ],
+   "linkedin": "Keep your home and your investment in separate lanes.\n\nBuying an investment property with the equity in your home is one of the most common things we help with. How it's wired up matters for years.\n\nThe easy way is to tie both properties together as security for each other. That's cross-collateralising. It works on day one. It's later, when you want to sell, refinance or buy again, that it gets in the way.\n\nWhat we prefer: a separate cash-out split against your home for the deposit and costs, with the investment loan standing on its own. You stay flexible, and the split used for the investment stays clean. How that interest is treated is one for your accountant.\n\nAsk how your two properties will be tied together. Ideally, they won't be.\n\nGeneral information only, not personal advice.\n\n#propertyinvestor #homeloan #equity",
+   "instagram": "Keep your home and your investment in separate lanes.\n\nSwipe for how we set up an investment purchase using the equity in your home: a separate split for the deposit and costs, no tying the two properties together, and why that keeps you flexible later.\n\nAlready bought with equity? Do you know whether your properties are tied together?\n\nGeneral information only, not personal advice.\n\n#propertyinvestor #equity #investmentproperty #mortgagebroker #lendingleverage"
+  }
+ ],
+ "held_back": [
+  {
+   "id": "p0-subdivide-two-numbers-qa",
+   "reason": "subdividing_can_lift_value scored 3, then 3 after a rewrite around 'ask a valuer for both numbers': the insight only says subdividing is 'worth looking at', and any stronger angle (when not to, costs, timing) would have to be invented. Needs a richer view from Aadi before it can carry a post."
+  }
+ ],
+ "new_insights": [],
+ "note": "Built by the Friday routine on 2027-01-01. Card PNGs in cards/2027-01-04/. No RBA card: no decision this week (the RBA does not meet in January) and no announcement text was provided. Plaud 18 Dec to 1 Jan: no recordings in the window (newest is 24 Nov, already handled), so no new insights. The 28-day rule excluded every key last used on or after 2026-12-07. Of the two unused keys, subdividing_can_lift_value was tried again and held back at the gate (see held_back), and own_home_vs_rentvesting_lifestyle_call was skipped at selection because it has already scored 3 twice. The rest are the oldest eligible keys, each in a new format: fund_investment_from_equity (carousel point, 11-09 -> five-slide note thread), permanent_payg and pay_off_car_loan (carousel points, 11-16 -> qa and myth), joint_ventures (take, 11-23 -> note). Pillars: money habits (p1), first home (p2), business owners (p3), complex lending (p4). Aadi to confirm: the two 11-16 keys have only appeared inside a carousel until now."
+}
